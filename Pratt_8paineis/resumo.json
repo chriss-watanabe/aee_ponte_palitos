@@ -1,0 +1,19 @@
+{
+  "geometria": "Pratt",
+  "vao_mm": 1000,
+  "altura_mm": 100,
+  "paineis": 8,
+  "carga_total_N": 196.20000000000002,
+  "reacao_esquerda_Rx_N": 2.2737367544323206e-13,
+  "reacao_esquerda_Ry_N": 49.04999999999956,
+  "reacao_direita_Rx_N": -1.1368683772161603e-13,
+  "reacao_direita_Ry_N": 49.04999999999961,
+  "elemento_critico": 12,
+  "grupo_critico": "top",
+  "forca_critica_N": -245.2499999999981,
+  "tensao_cisalhamento_MPa": -6.50185577942731,
+  "FS_flambagem_fraco": 1.3735448870779137,
+  "FS_flambagem_forte": 4.364705019240023,
+  "no_deslocamento_max": 4,
+  "Uy_max_mm": -1.6922909212343344
+}

@@ -1,0 +1,19 @@
+{
+  "geometria": "Warren",
+  "vao_mm": 1000,
+  "altura_mm": 100,
+  "paineis": 8,
+  "carga_total_N": 196.20000000000002,
+  "reacao_esquerda_Rx_N": -1.1368683772161603e-12,
+  "reacao_esquerda_Ry_N": 49.049999999999784,
+  "reacao_direita_Rx_N": -4.547473508864641e-13,
+  "reacao_direita_Ry_N": 49.0499999999999,
+  "elemento_critico": 12,
+  "grupo_critico": "top",
+  "forca_critica_N": -245.24999999999832,
+  "tensao_cisalhamento_MPa": -6.501855779427316,
+  "FS_flambagem_fraco": 1.3735448870779123,
+  "FS_flambagem_forte": 4.364705019240019,
+  "no_deslocamento_max": 4,
+  "Uy_max_mm": -1.5748390752392183
+}

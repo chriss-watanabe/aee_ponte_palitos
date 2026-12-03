@@ -1,0 +1,19 @@
+{
+  "geometria": "Howe",
+  "vao_mm": 1000,
+  "altura_mm": 100,
+  "paineis": 8,
+  "carga_total_N": 196.20000000000002,
+  "reacao_esquerda_Rx_N": 1.1368683772161603e-13,
+  "reacao_esquerda_Ry_N": 49.0499999999995,
+  "reacao_direita_Rx_N": 1.1368683772161603e-13,
+  "reacao_direita_Ry_N": 49.04999999999944,
+  "elemento_critico": 12,
+  "grupo_critico": "top",
+  "forca_critica_N": -183.9374999999988,
+  "tensao_cisalhamento_MPa": -4.876391834570489,
+  "FS_flambagem_fraco": 1.8313931827705492,
+  "FS_flambagem_forte": 5.819606692320023,
+  "no_deslocamento_max": 4,
+  "Uy_max_mm": -1.7409453670769
+}
